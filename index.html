@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Cute Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Cute Garden 🌱</h1>
+
+<button onclick="show('capture')">Capture</button>
+<button onclick="show('garden')">Garden</button>
+<button onclick="show('log')">Log</button>
+
+<div id="capture">
+  <input type="file" id="file">
+  <input type="text" id="title" placeholder="title">
+  <textarea id="note" placeholder="diary..."></textarea>
+  <button onclick="save()">Save</button>
+</div>
+
+<div id="garden" style="display:none;"></div>
+
+<div id="log" style="display:none;"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
